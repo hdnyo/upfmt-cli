@@ -12,3 +12,5 @@ Output:
 ```text
 1d 2h 3m
 ```
+
+Pass `--stdin` to read one value per line from standard input.
